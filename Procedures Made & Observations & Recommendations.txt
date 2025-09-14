@@ -1,0 +1,176 @@
+DATA COLLECTION: 
+- Connected the public database of CTU Relational Dataset Repository to PowerBI.
+
+
+DATA CLEANING & DATA PREPARATION: 
+
+1.) Using POWER QUERY:
+	1.1 - Cleaned go_methods table that has duplicate values, and created a new table from the original table since it is in a public database.
+
+
+DATA MODELING, DAX, & ANALYSIS:
+
+1.) Created a Measures List as a compiler for all the measures created.
+
+Performance Growth Measures (Percentage Change)
+
+	% cogs Growth & YEAR % cogs Growth – % change in Cost of Goods Sold vs previous period
+
+	% margin growth & YEAR % margin growth  – % change in Profit Margin vs previous period
+
+	% profit Growth & YEAR % profit Growth – % change in Profit vs previous period
+
+	% sales Growth & YEAR % sales Growth – % change in Sales vs previous period
+	
+
+Averages (Per Day)
+
+	Average Daily Profit – Average profit per day (numeric, currency)
+	Average Daily Sales – Average sales per day (numeric, currency)
+
+Absolute Value KPIs (Currency)
+
+	COGS – Cost of Goods Sold
+	PROFIT – Total profit amount
+	SALES – Total sales amount
+
+Growth Metrics (Absolute & Percentage)
+
+	COGS Growth – Change in COGS vs previous period 
+	Margin Growth – Change in margin vs previous period 
+	Profit Growth – Change in profit vs previous period
+	Sales Growth – Change in sales vs previous period 
+
+Previous Period KPIs (Currency or Percentage)
+
+	prev month cogs – COGS for the previous month
+	prev month margin – Profit margin for the previous month (percentage)
+	prev month profit – Profit for the previous month
+	prev month sales – Sales for the previous month
+	
+
+	YEAR prev COGS - COGS for the previous Year
+	YEAR prev margin - Margin for the previous Year
+	YEAR prev profit - Profit for the previous Year
+	YEAR prev sales - Sales for the previous Year
+
+Ratios & Percentages
+	
+	Profit Margin – (Profit ÷ Sales) × 100 (percentage)
+
+
+
+
+2.) Created another table for the Calendar that determines all the dates within the transactions from all the tables.
+	2.1 - Made a relationship connection using the newly made Tables (Calendar), and the go_retailers table for the Country Performance.
+
+
+
+
+3.) DATA VISUALIZATION: 
+
+	3.1) Visualization 1: Time Series Line Chart (Daily Details)
+
+		Type: Dual-axis line chart
+		Data: Daily performance
+		Metrics:
+
+		Gray line: Average Daily Sales 
+		Green line: Average Daily Profit 
+
+		Features: Shows clear trend lines with data points marked
+
+
+	3.2) Visualization 2: Matrix (Country & Product Performance)
+
+		Type: Side-by-side horizontal bar charts
+		Left panel - Country Performance:
+
+		Countries listed vertically
+		Two metrics per country: Sales (gray bars) and Profit (green bars)
+		Values displayed at the end of each bar
+
+
+	3.3) Visualization 3: Clustered Bar Chart (Retailer Type Performance)
+
+		Retailers listed vertically
+		Two metrics per category: Sales (gray bars) and Profit (green bars)
+
+
+
+	3.4) Additional Elements:
+
+		KPI Cards: Four summary metric boxes at the top showing Sales, Profit, COGS, and Profit Margin %
+		Filter Controls: Month selector (February selected) and Year selector (2015 selected)
+		Color Coding: Consistent gray for sales, green for profit throughout
+
+
+
+
+Observations:
+
+Year 2015: 
+- It has a strong initial performance - the Baseline Year.
+
+Year 2016:
+- It has an aggressive growth. 
+- Reached the highest Growth Rate.
+- It approached the "Growth First" approach wherein scaling had been the priority despite the dip of Profit Margin.
+
+Year 2017:
+- It is the Peak Year. It maintained strong growth while improving the margin.
+- Found the balance between volume and efficiency.
+
+Year 2018:
+- Considered to be the "Crisis Year".
+- Despite the dramatic decline of majority of KPIs, it got the highest Profit Margin.
+- The bright side, it displayed a great discipline of the Costs (COGS) during the crisis.
+
+
+Country Performance:
+- Observing the Sales & Profit of all the country listed throughout the years (2015-2018), the United States United Kingdom, Germany, South Korea, Switzerland were the most consistent high performers. 
+- In the Year 2017 or known as the Peak Year, Mexico and Netherlands stands out of the usual list of  consistent high performers.
+
+Weak Performers: 
+- The only Country that remained a weak performer is the Denmark. In the year 2015, it did not even hit the Million mark unlike the other countries in both Sales and Profit. In the year 2016, it improved the Sales a little higher but the Profit remained unstable - this happened on the trailing remaining years.
+
+Retailer Performances:
+- Noticing the Retailer performances, the Department Store, Outdoor Shop, Golf Shop were the most consistent and highest performers among the Retailers. 
+- On the other side, Direct Marketing was the most consistent low performer among the retailers.
+
+
+Recommendations:
+
+Recommendation #1: Replicate the strategy made in the Peak Year (2017)
+	
+	1.) Conduct detailed analysis of 2017 monthly operations. Identify specific strategies, campaigns, and operational changes.
+	2.) Implement 2017's successful practices/operations and use the practices that has been made maintaining the 2018's cost discipline.
+
+
+Recommendation #2: Geographic Portfolio Optimization
+
+	1.) Since Denmark was the Weakest among the group, there should be an assessment within a specified time. From there, make a decision if the operation will continue or should have completely layoff.
+	2.) Double down on the consistent top performers, increase investment by a little bit of percentage.
+	3.) Leverage the 2017 breakout, deep dive into what the Mexico and Netherlands made them stand out in the year 2017. If replicable factors exist, scale them up
+If one-time events, maintain current investment levels.
+	
+	Resource Allocation:
+		1.) Redirect Denmark resources to top performers if it still not performing well.
+
+
+
+Recommendation #3: Channel Strategy Overhaul
+
+	1.) Since Direct Marketing has been the most consistent underperformer across all years, there should be an assessment within a specific time. From there, make a decision if the operation will continue or should have completely layoff.
+
+	2.) Maximize the most consistent high performer channels, increase investments. Department Store is the strongest performer, expand partnerships can also be possible.
+
+
+
+
+
+
+
+
+
+
